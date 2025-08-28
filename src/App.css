@@ -1,0 +1,73 @@
+* { box-sizing: border-box; }
+
+body {
+  
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #f6f7fb;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+
+  display: flex;
+    justify-content: center;  
+  align-items: flex-start;    
+  padding: 40px 0;
+}
+
+/* Centered container */
+.App {
+  width: 100%;
+  max-width: 1000px;  
+  padding: 0 16px;
+}
+
+/* Card-like wrapper for table */
+.table-wrap {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,.08);
+  overflow: hidden;
+}
+
+/* Table */
+.posts-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+/* Header centered */
+.posts-table thead th {
+  text-align: center;   /* header center */
+  padding: 14px 16px;
+  background: #f2f4f7;
+  font-weight: 700;
+  font-size: 16px;
+  letter-spacing: .3px;
+}
+
+/* Body cells centered */
+.posts-table tbody td {
+  text-align: center; 
+  padding: 14px 16px;
+  border-top: 1px solid #eee;
+  vertical-align: middle;
+}
+
+
+/* Column-specific tweaks */
+.posts-table td.id {
+  text-align: center;
+  font-weight: 600;
+}
+
+.posts-table td.title {
+  font-weight: 600;
+}
+
+.posts-table tbody tr:hover {
+  background: #fafafa;
+}
+
+.no-data {
+  text-align: center;
+  padding: 24px;
+}

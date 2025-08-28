@@ -1,0 +1,32 @@
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+.post-card{
+  padding: 20px;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  gap: 10px;
+  margin: 5px;
+  display: flex;
+}
+
+.post-card li{
+  display: flex;
+  align-items: center;
+}
+
+.post-card title {
+  display: flex;
+  align-items: center;
+}
+
+
+.post-card body {
+  display: flex;
+  align-items: center;
+  
+}
